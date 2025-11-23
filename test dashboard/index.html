@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Water Dashboard</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="card">
+      <div class="title">Water Quality</div>
+      <div class="metrics">
+        <div class="metric-box"><div>pH</div><div class="metric-value">6.8</div></div>
+        <div class="metric-box"><div>Turbidity</div><div class="metric-value">3.5 NTU</div></div>
+        <div class="metric-box"><div>TDS</div><div class="metric-value">420 mg/L</div></div>
+        <div class="metric-box"><div>Temp</div><div class="metric-value">18.7°C</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="title">Water Quality Trends</div>
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="card">
+      <div class="title">Recommendations</div>
+      <div class="recommend high">High Turbidity - Check contamination sources</div>
+      <div class="recommend">Low pH - Adjust pH levels</div>
+    </div>
+
+    <div class="card">
+      <div class="title">Problematic Locations</div>
+      <div id="map">Map Placeholder</div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
